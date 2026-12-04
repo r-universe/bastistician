@@ -8,3 +8,6 @@
 [submodule "polyCub"]
 	path = polyCub
 	url = https://github.com/bastistician/polycub
+[submodule "surveillance"]
+	path = surveillance
+	url = https://codeberg.org/ee-hub/surveillance
